@@ -35,7 +35,7 @@ concurrency:
 
 env:
   # renovate: datasource=docker depName=quay.io/pypa/manylinux_2_28_x86_64
-  MANYLINUX_IMAGE: quay.io/pypa/manylinux_2_28_x86_64:latest@sha256:bebc4d849e2a03ded5255f6ab2bc20accf34e892eb2f2e5d9d8341acf8836058
+  MANYLINUX_IMAGE: quay.io/pypa/manylinux_2_28_x86_64:latest@sha256:277f0f39fe27975b3e40beaab66f459089f574bd0429b84baa319052a9fada8a
 
 jobs:
   build:
